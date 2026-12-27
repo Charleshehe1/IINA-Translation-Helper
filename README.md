@@ -14,6 +14,7 @@
 2、选择模型
 
 首次安装是MacOS自带，这个需要联网，并且识别率很一般
+
 建议选择Whipser 标准版，精度较好，文件大小适中，纯本地运行不依赖网络
 <img width="1512" height="665" alt="截屏2026-12-28 02 52 37" src="https://github.com/user-attachments/assets/bfad8c7f-1ac6-420a-9251-1f8adc8a8043" />
 
