@@ -35,7 +35,8 @@
 在插件中选择-菜单管理器插件
 <img width="1512" height="664" alt="截屏2026-12-27 23 41 22" src="https://github.com/user-attachments/assets/5ea6a61a-d2aa-4123-98b5-100f21b08de5" />
 找到插件-翻译助手-偏好设置
-<img width="1512" height="663" alt="截屏2026-12-27 23 41 54" src="https://github.com/user-attachments/assets/89d54f9c-f9b9-424b-b67d-35f31718a62e" />
+<img width="881" height="526" alt="截屏2026-12-28 02 59 39" src="https://github.com/user-attachments/assets/fbce5385-cd09-465a-af05-ae1be0f20964" />
+
 
 故障排除
 
