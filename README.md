@@ -26,8 +26,12 @@
 <img width="1512" height="663" alt="截屏2026-12-27 23 41 54" src="https://github.com/user-attachments/assets/89d54f9c-f9b9-424b-b67d-35f31718a62e" />
 
 故障排除
+
 重复安装或者更新可能遇到如下报错
+
 <img width="257" height="315" alt="截屏2026-12-27 20 42 47" src="https://github.com/user-attachments/assets/a92ca637-5857-469f-8137-38fead2fa718" />
+
 找到插件-翻译助手-偏好设置，选择卸载后重新安装
+
 <img width="883" height="480" alt="截屏2026-12-27 23 42 12" src="https://github.com/user-attachments/assets/023c4c93-970e-4c8d-888f-4c855b759c6d" />
 
