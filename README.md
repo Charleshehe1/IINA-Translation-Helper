@@ -4,7 +4,9 @@
 打开IINA翻译助手-1.0.0.iinaplgz进行安装
 
 基础使用方法
+
 1、首次使用需要下载翻译包，在MacOS的设置中-通用-语言与地区-最下方找到翻译语言，下载需要的语言包
+
 <img width="723" height="736" alt="截屏2026-12-27 23 42 49" src="https://github.com/user-attachments/assets/8afe615a-efdc-426f-9ea3-425929d7d6ef" />
 
 2、识别人声
