@@ -35,6 +35,11 @@
 在插件中选择-菜单管理器插件
 <img width="1512" height="664" alt="截屏2026-12-27 23 41 22" src="https://github.com/user-attachments/assets/5ea6a61a-d2aa-4123-98b5-100f21b08de5" />
 找到插件-翻译助手-偏好设置
+
+新版界面
+<img width="608" height="499" alt="截屏2026-12-28 14 45 54" src="https://github.com/user-attachments/assets/c22e735b-c9ec-4500-953b-2d2d2b521e03" />
+
+旧版界面
 <img width="881" height="526" alt="截屏2026-12-28 02 59 39" src="https://github.com/user-attachments/assets/fbce5385-cd09-465a-af05-ae1be0f20964" />
 
 
@@ -46,5 +51,9 @@
 
 找到插件-翻译助手-偏好设置，选择卸载后重新安装
 
+新版界面
+<img width="609" height="505" alt="截屏2026-12-28 14 29 39" src="https://github.com/user-attachments/assets/6cc9ba1e-4464-4886-b00f-7a4f50209c28" />
+
+旧版界面
 <img width="883" height="480" alt="截屏2026-12-27 23 42 12" src="https://github.com/user-attachments/assets/023c4c93-970e-4c8d-888f-4c855b759c6d" />
 
