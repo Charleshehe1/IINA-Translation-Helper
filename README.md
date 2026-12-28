@@ -55,7 +55,8 @@
 
 新版界面
 
-<img width="609" height="505" alt="截屏2026-12-28 14 29 39" src="https://github.com/user-attachments/assets/6cc9ba1e-4464-4886-b00f-7a4f50209c28" />
+<img width="609" height="505" alt="截屏2026-12-28 14 29 39" src="https://github.com/user-attachments/assets/52d9fef2-f9e0-40a8-bef2-7b6a3660d96d" />
+
 
 旧版界面
 
